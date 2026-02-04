@@ -1,0 +1,136 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    background-color: #212121;
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.app-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 8px; /* Para un icono con bordes ligeramente redondeados */
+}
+
+h1 {
+    margin: 0;
+    font-size: 1.5em;
+}
+
+.controls {
+    background-color: #3a3a3a;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+button {
+    background-color: #d32f2f; /* Rojo de "El Callejón" */
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.9em;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #b71c1c;
+}
+
+.table-container {
+    overflow-x: auto; /* Permite desplazamiento horizontal en tablas grandes */
+    margin: 20px;
+    flex-grow: 1; /* Para que ocupe el espacio restante */
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: left;
+    white-space: nowrap; /* Evita que el texto se rompa */
+}
+
+th {
+    background-color: #4CAF50; /* Verde para encabezados */
+    color: white;
+    font-weight: bold;
+    position: sticky; /* Encabezados pegajosos al hacer scroll */
+    top: 0;
+    z-index: 10;
+}
+
+th:first-child {
+    background-color: #d32f2f; /* Rojo para "PRODUCTO" */
+}
+
+td[contenteditable="true"] {
+    background-color: #fffde7; /* Ligero amarillo para celdas editables */
+    cursor: text;
+}
+
+/* Estilos para los íconos de aprobación/rechazo */
+.check-icon {
+    color: #4CAF50; /* Verde */
+    font-weight: bold;
+}
+
+.cross-icon {
+    color: #d32f2f; /* Rojo */
+    font-weight: bold;
+}
+
+/* Para pantallas más pequeñas */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 1.2em;
+    }
+    .controls {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    button {
+        width: 100%;
+    }
+    .table-container {
+        margin: 10px;
+    }
+    th, td {
+        padding: 8px 5px;
+        font-size: 0.8em;
+    }
+}
+.tool-btn {
+    background-color: #555;
+}
+.tool-btn {
+    background-color: #555;
+}
+.tool-btn.active {
+    background-color: #ff9800; /* Color naranja cuando está seleccionado */
+    border: 2px solid white;
+}
+
